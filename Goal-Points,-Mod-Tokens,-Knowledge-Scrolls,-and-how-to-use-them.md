@@ -13,7 +13,7 @@ When you complete these quests you receieve one Goal Point. Goal Points are expl
 Knowledge Scrolls are found in various loot tables, which can be seen by running the command /knowledge.
 <img width="890" height="384" alt="{B9A1B93C-0567-4E9F-9493-3EE81C4303E0}" src="https://github.com/user-attachments/assets/f3eccdcc-fc58-43d5-abd4-231c2fa37300" />
 
-You can redeem Knowledge Scrolls for various unlocks, or you can transform them into Knowledge Points which you then use to purchase additional Wheel Spins. In the Unlockables Quest tab, you can trade in Knowledge Scrolls for new mods, progress existing ones, upgrade our starter kit, or unlock new Origins and Classes for future worlds.
+You can redeem Knowledge Scrolls for various unlocks, or you can transform them into Knowledge Points which you then use to purchase additional Wheel Spins. In the Unlockables Quest tab, you can trade in Knowledge Scrolls for commands, new mods, progress existing ones, upgrade our starter kit, or unlock new Origins and Classes for future worlds.
 <img width="452" height="580" alt="{C41E0D23-746B-41AD-B2BF-E10124535D00}" src="https://github.com/user-attachments/assets/b38aaddc-05e0-4e92-b7bc-8caa31793064" />
 
 
