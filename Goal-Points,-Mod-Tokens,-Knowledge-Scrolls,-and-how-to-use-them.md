@@ -22,6 +22,7 @@ Mod Tokens are found in various loot tables, which can be seen by running the co
 <img width="758" height="221" alt="{96BDFD95-A758-4AF8-B763-984E3A776BE5}" src="https://github.com/user-attachments/assets/3ae614d2-f876-40a8-b4c3-567a899655ce" />
 
 You can redeem Mod Tokens for various unlocks, or you can transform them into Mod Token Points which you can then use to spin the Mod wheel. These can ONLY be spent on the mod wheel, and no other wheels. These mods can be purchased in the FTBQuest Menu.
+
 <img width="551" height="520" alt="{77C8BACD-90B6-4C8E-85DB-5B4C0A72E5B5}" src="https://github.com/user-attachments/assets/3ed7eb98-a30d-4519-879e-dcca4bd0ac9a" />
 
 
